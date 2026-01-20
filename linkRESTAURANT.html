@@ -1,1 +1,144 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <title>ร้านชานมไข่มุก</title>
 
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: "Segoe UI", Arial, sans-serif;
+            background-color: #f3f4f6;
+            color: #333;
+        }
+
+        header {
+            background-color: #4a6b3c;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .restaurant-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
+        }
+
+        .restaurant-card {
+            background-color: #ffffff;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transition: transform 0.25s;
+        }
+
+        .restaurant-card:hover {
+            transform: translateY(-6px);
+        }
+
+        .restaurant-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            background-color: #ddd;
+        }
+
+        .card-body {
+            padding: 15px;
+            text-align: center;
+        }
+
+        .card-body h2 {
+            margin: 10px 0 5px;
+            font-size: 20px;
+            color: #4a6b3c;
+        }
+
+        .card-body p {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 15px;
+        }
+
+        .card-body button {
+            background-color: #4a6b3c;
+            color: white;
+            border: none;
+            padding: 8px 18px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ร้านชานมไข่มุกยอดนิยม</h1>
+
+</header>
+
+<div class="container">
+    <div class="restaurant-grid">
+
+        <div class="restaurant-card">
+            <img src="https://www.brandbuffet.in.th/wp-content/uploads/2018/04/koi-Stotr-the-mall.jpg" alt="KOI Thé">
+            <div class="card-body">
+                <h2>KOI Thé</h2>
+                <p>แบรนด์ชานมพรีเมียมจากไต้หวัน</p>
+                <button>ดูร้าน</button>
+            </div>
+        </div>
+
+        <div class="restaurant-card">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaLSLsFxzmMYCRxJU7dkH6nCsyBA4dmr_rDg&s" alt="GAGA">
+            <div class="card-body">
+                <h2>GAGA</h2>
+                <p>ชานมไข่มุกสไตล์พรีเมียมในไทย</p>
+                <button>ดูร้าน</button>
+            </div>
+        </div>
+
+        <div class="restaurant-card">
+            <img src="https://positioningmag.com/wp-content/uploads/2019/05/Fire-Tiger_1.jpg" alt="Fire Tiger">
+            <div class="card-body">
+                <h2>Fire Tiger</h2>
+                <p>ชานมไข่มุกบราวน์ชูการ์ชื่อดัง</p>
+                <button>ดูร้าน</button>
+            </div>
+        </div>
+
+        <div class="restaurant-card">
+            <img src="https://img.wongnai.com/p/1920x0/2021/08/30/610ba351aac84d9c89972f960da5d61e.jpg" alt="The Alley">
+            <div class="card-body">
+                <h2>The Alley</h2>
+                <p>ชานมไข่มุกพรีเมียมโลโก้กวาง</p>
+                <button>ดูร้าน</button>
+            </div>
+        </div>
+
+        <div class="restaurant-card">
+            <img src="https://image.makewebeasy.net/makeweb/c_c_409x409/vaQzGnSlA/branches/IMG_5271_2.jpg?v=202405291424" alt="ChaTraMue">
+            <div class="card-body">
+                <h2>ChaTraMue</h2>
+                <p>ชาไทยแท้ แบรนด์ดังระดับประเทศ</p>
+                <button>ดูร้าน</button>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
